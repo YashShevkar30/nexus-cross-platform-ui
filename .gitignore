@@ -1,0 +1,6 @@
+# Xcode
+.build/
+Packages/
+*.xcodeproj/
+*.xcworkspace/
+.DS_Store
